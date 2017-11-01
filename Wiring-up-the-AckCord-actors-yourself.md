@@ -1,0 +1,1 @@
+While AckCord comes with a default setup to connect using `DiscordClient`, it's by far not the only approach.

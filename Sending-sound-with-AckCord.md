@@ -1,3 +1,5 @@
+The recommended way to use audio with AckCord at this point is through the lavaplayer. However, if you want to create a custom implementation, read on.
+
 # Manual labor
 If you want to send sound with AckCord, you currently have to set up and wire up most of the actors yourself. AckCord still hides the details of the WebSocket and UDP connection though. 
 

@@ -5,3 +5,6 @@ So, what is an `APIMessage` then? An `APIMessage` is a more straightforward fram
 
 # Publishing to the cache
 You can also publish other changes to the cache. In most cases, you can use the utility methods on the cache object itself (`publishSingle`, `publishMany`)
+
+# Gateway requests
+While most requests are made through routes and HTTP requests, there are some that are done through the gateway. The `Cache` object contains a `Sink` you can connect to, to publish these requests. The valid requests to send to this `Sink` is `StatusUpdate`, `VoiceStateUpdate`, `VoiceServerUpdate` and `RequestGuildMembers`.
